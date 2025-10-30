@@ -1,0 +1,17 @@
+{
+  "name": "onetap-vouchers-contract",
+  "version": "1.0.0",
+  "description": "Smart contracts for OneTap Vouchers system",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network hederaTestnet",
+    "update-abi": "node update-abi.js",
+    "build": "npm run compile && npm run update-abi"
+  },
+  "dependencies": {
+    "hardhat": "^2.22.9",
+    "@nomicfoundation/hardhat-ethers": "^3.0.6",
+    "ethers": "^6.13.2",
+    "dotenv": "^16.4.5"
+  }
+}
